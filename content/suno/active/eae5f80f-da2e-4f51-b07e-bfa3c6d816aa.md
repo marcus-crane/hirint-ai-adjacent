@@ -39,8 +39,6 @@ Check out the Suno version of this role here! <https://suno.com/s/5PM0iz75OE9UML
 
 # **What You'll Need**
 
-## **Must-Haves**
-
 * 5–7 years in software engineering, including 2+ years directly managing engineers: hiring, developing, and running firm performance cycles
 * Active, hands-on coding experience: you write and review code, weigh trade-offs, and guide architecture from inside the codebase
 * Architectural fluency and strong API design skills
