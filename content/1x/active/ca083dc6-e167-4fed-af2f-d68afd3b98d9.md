@@ -12,7 +12,7 @@ departments:
 compensation: $150K – $200K • Offers Equity
 ---
 
-**Role Name:** Project Manager - Facilities and Construction
+**Role Name:** Infrastructure Manager - Facilities and Construction
 
 **Department:** Infrastructure
 

@@ -91,4 +91,6 @@ The opportunity is to define the strategy, hire the team, and shape what we buil
 
 This role is remote-first, so it can be executed from anywhere in the United States, however the ability to operate in EST, CST, or PST timezones is required. There is a preference for candidates to be based in New York or San Francisco, with the option to work out of our office.
 
-We are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.
+We are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.  
+  
+To find out how we use and protect your personal data during the hiring process, please see our [Candidate Privacy Notice](https://elevenlabs.io/assets/pdf/candidate-privacy-notice.pdf).
