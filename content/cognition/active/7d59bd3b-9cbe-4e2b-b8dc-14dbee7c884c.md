@@ -6,7 +6,7 @@ source: ashby
 url: https://jobs.ashbyhq.com/cognition/7d59bd3b-9cbe-4e2b-b8dc-14dbee7c884c
 lastmod: '2026-12-03T01:19:52.721+00:00'
 date: '2026-12-03T01:19:52.721+00:00'
-location: Washington DC
+location: North America | Washington DC, San Francisco
 departments:
 - General & Administrative
 - Legal
@@ -22,7 +22,7 @@ Building Devin is just the first step—our hardest challenges still lie ahead. 
 
 ## **About the role**
 
-States are moving quickly on AI, with new bills on transparency, automated decision-making, procurement, workforce and liability every session. We're hiring a Director, State Affairs to own Cognition's engagement with state legislatures, governors' offices, state attorneys general and state agencies.
+States are moving quickly on AI, with new bills on transparency, automated decision-making, procurement, workforce and liability every session. We're hiring a State Affairs leader to own Cognition's engagement with state legislatures, governors' offices, state attorneys general and state agencies.
 
 Working with the VP, U.S. Policy you’ll turn the policy strategy into action in the states, starting with California, New York, Texas, Colorado and Virginia (and anywhere else needed). You'll be one of the first members of a small, growing policy team, working closely with Legal, go-to-market and product leaders.
 
