@@ -35,7 +35,7 @@ This role is based in our **Seoul** office. We use a hybrid work model of 3 days
 **You might thrive in this role if you:**
 
 * Have the ability to speak Korean (full proficiency) and English (professional fluency).
-* Deep knowledge and/or experience in one or more of these areas: chip design, robotics, hardware & physical AI, life sciences.
+* Deep knowledge and/or experience in one or more of these areas: cybersecurity, chip design, robotics, hardware & physical AI, life sciences.
 * Have 5+ years of experience as a software engineer, ML engineer or equivalent, ideally in a startup environment; experience as a founder or founding engineer is highly valued.
 * Have passion for startups and a belief in their potential to become future large enterprises.
 * Are proficient in Python, JavaScript, and a strong grasp of AI/LLM best practices.
