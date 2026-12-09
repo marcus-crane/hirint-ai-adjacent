@@ -21,18 +21,19 @@ Our team is extremely talent-dense. Among our founding team, we have world-class
 Building Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us.
 
 **About the Role**  
-We’re hiring a Strategy & GTM Operations to build and own the frameworks, systems and strategy that keep our revenue engine running—from pipeline management and forecasting to sales performance, insights, data and more. You’ll partner closely with GTM leadership to translate business goals into scalable processes, ensure data accuracy across the funnel, and design initiatives that accelerate deals and improve predictability.
+In this Strategy & GTM Operations role, you’ll help shape the region’s growth strategy and own how we plan, forecast and measure sales performance. You’ll work closely with GTM leadership to turn revenue goals into operating plans and give sales and partner leaders a clear view of where deals are progressing, where they’re stalling and what to do next.
 
-**In this role you will:**
+**What you’ll do**
 
-* Contribute to the region’s strategy cross-functionally (Marketing, Advisor program, ICP, forecast, pipeline generation, QBR, target and headcount setting etc.) as a thought partner
-* Build revenue planning and forecasting as we scale
-* Pilot and scale things quickly and iterate even faster
+* Shape regional GTM strategy alongside Sales, Marketing, Partners and the advisor programme. Refine our ideal customer profile and decide where to focus pipeline generation efforts.
+* Build the region’s revenue planning and forecasting processes as we scale. Partner with leadership to set targets, plan headcount and run quarterly business reviews.
+* Own data quality across the funnel. Use pipeline and performance insights to help teams move deals forward and improve forecast accuracy.
+* Take ideas from proposal to pilot quickly. Test them with the field, iterate on feedback and scale what works.
 
-**Requirements for the role:**
+**What you’ll bring**
 
-* Data-driven. Ex-founder, ex-IB
-* You thrive in high-intensity, high-autonomy environments. You have very high agency.
+* Experience as a founder or in investment banking, with a track record of using data to make clear business recommendations.
+* You thrive in a fast-paced environment with a high degree of autonomy. You spot what needs to happen, make decisions with incomplete information and see the work through.
 
 ## **Our Commitment**
 
