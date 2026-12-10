@@ -20,20 +20,20 @@ Skydio’s mission is to make the world safer and more efficient through autonom
 
 The RFD Platform team builds the browser platform every remote pilot uses: live video, telemetry, the map, and flight controls. As an intern, you will ship production features with engineers, designers, and product managers, and you will have room to follow a problem past the frontend when that is where it leads.
 
-### How you’ll make an impact
+**How you'll make an impact**
 
 * Design and implement pilot-facing features that help operators make faster, safer decisions while flying.
 * Leverage curiosity, technical skill, and a collaborative mindset to help make the world more productive, creative, and safe with autonomous drones.
 * Collaborate across functions (product managers, designers, engineers, and support) to deliver high-quality, impactful features to customers.
 
-### Project examples
+**Project examples**
 
 * Build on the multi-cockpit view that allows pilots to open several drone pilots at once.
-* Ship a camera control like click-to-focus. Hold F, click a point in the live video, and lock focus and exposure on a moving target
+* Ship a camera control like click-to-focus. Hold F, click a point in the live video, and lock focus and exposure on a moving target.
 * Add a map layer like the flight-path breadcrumbs where pilots can turn on a live trail of where the drone has flown.
 * Render AR bounds around subject tracks from the vehicle, and allow users to interface to instruct the drone to follow a vehicle.
 
-### What makes you a good fit
+**What makes you a good fit**
 
 * Solid software engineering foundation and a commitment to writing clean, well-architected code.
 * Junior, senior, or MS-level student with meaningful project or internship experience developing modern web applications that connect to backend APIs and data systems.

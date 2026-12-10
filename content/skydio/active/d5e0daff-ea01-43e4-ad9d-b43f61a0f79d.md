@@ -34,17 +34,17 @@ You will lead complex, large-scale factory design from concept through commissio
 * Serve as the owner’s representative for all construction activities, ensuring alignment with business and production goals
 * Develop and manage project scopes, schedules, budgets, and capital expenditure plans as it pertains to factory equipment and facility requirements
 
-  **Equipment Commissioning & Handover**
+**Equipment Commissioning & Handover**
 
-  + Oversee commissioning of facilities, ensuring readiness for manufacturing operations
-  + Drive punch list completion, final inspections, and occupancy approvals
-  + Ensure smooth transition from construction to operations
+* Oversee commissioning of facilities, ensuring readiness for manufacturing operations
+* Drive punch list completion, final inspections, and occupancy approvals
+* Ensure smooth transition from construction to operations
 
 **Construction Management**
 
 * Support as needed general contractors, subcontractors, architects, and engineering firms
 * Support construction execution, including site development, civil works, structural, MEP (mechanical, electrical, plumbing), and utilities infrastructure
-* Conduct regular site inspections to monitor progress, quality, and safety compliance to ensure ensure factory deliverables
+* Conduct regular site inspections to monitor progress, quality, and safety compliance to ensure factory deliverables
 
 **Project Delivery & Controls**
 
