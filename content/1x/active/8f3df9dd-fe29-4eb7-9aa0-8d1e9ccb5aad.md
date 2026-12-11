@@ -1,5 +1,5 @@
 ---
-title: 'Mechanical Engineer - Ropes '
+title: 'Senior Mechanical Engineer - Ropes '
 status: active
 id: 8f3df9dd-fe29-4eb7-9aa0-8d1e9ccb5aad
 source: ashby
@@ -9,7 +9,7 @@ date: '2026-11-19T18:30:08.065+00:00'
 location: San Carlos, CA
 departments:
 - 'Hardware Engineering '
-compensation: $150K – $200K
+compensation: $175K – $215K • Offers Equity
 ---
 
 # **About 1X**
@@ -103,7 +103,7 @@ Most importantly, you take ownership of the system from fundamental material beh
 
 # **Compensation Range**
 
-$150,000 - $200,000 + Equity
+$175,000 - $215,000 + Equity
 
 # **Benefits**
 

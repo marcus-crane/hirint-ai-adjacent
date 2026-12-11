@@ -20,7 +20,7 @@ As a Partner Applied AI Engineer, you’ll support systems integrators and their
 
 **About the Role**
 
-We are looking for a driven solutions leader with a product mindset as one og the the founding Partner AIE to own the technical engagement with our systems integrators (including GSIs, RSIs, and boutique SIs) and ensure their customers achieve tangible business value with GenAI. You will help partners identify high-value use cases and provide technical enablement through the implementation of AI solutions. Your efforts will accelerate partners’ time to unlock distribution and adoption, ensuring they deliver exceptional results for our joint customers while maintaining high-quality standards. You will collaborate closely with Sales, Solutions Engineering, Applied Research, and Product teams, and you will report to the Head of Solutions Architecture.
+We are looking for a driven solutions leader with a product mindset as one of the founding Partner AIE to own the technical engagement with our systems integrators (including GSIs, RSIs, and boutique SIs) and ensure their customers achieve tangible business value with GenAI. You will help partners identify high-value use cases and provide technical enablement through the implementation of AI solutions. Your efforts will accelerate partners’ time to unlock distribution and adoption, ensuring they deliver exceptional results for our joint customers while maintaining high-quality standards. You will collaborate closely with Sales, Solutions Engineering, Applied Research, and Product teams, and you will report to the Head of Solutions Architecture.
 
 This role is based in **São Paulo**. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.
 
