@@ -12,7 +12,7 @@ departments:
 - Mission Ops - Boats
 offices:
 - Remote, U.S.
-compensation: $63.50 per hour • Offers Equity
+compensation: $69.45 per hour • Offers Equity
 ---
 
 Saronic Technologies is a leader in revolutionizing autonomy at sea, dedicated to developing state-of-the-art solutions that enhance maritime operations through autonomous and intelligent platforms.
