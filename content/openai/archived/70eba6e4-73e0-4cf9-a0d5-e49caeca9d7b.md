@@ -1,6 +1,6 @@
 ---
 title: Onboarding Program Manager - APAC
-status: active
+status: archived
 id: 70eba6e4-73e0-4cf9-a0d5-e49caeca9d7b
 source: ashby
 url: https://jobs.ashbyhq.com/openai/70eba6e4-73e0-4cf9-a0d5-e49caeca9d7b

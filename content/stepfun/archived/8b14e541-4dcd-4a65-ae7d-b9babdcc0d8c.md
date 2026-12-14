@@ -1,6 +1,6 @@
 ---
 title: 具身智能与机器人领域专家/研究工程师（大模型·仿真环境·Embodied Agent）
-status: active
+status: archived
 id: 8b14e541-4dcd-4a65-ae7d-b9babdcc0d8c
 source: moka
 url: https://app.mokahr.com/social-recruitment/step/94904/job/8b14e541-4dcd-4a65-ae7d-b9babdcc0d8c
