@@ -4,11 +4,12 @@ status: active
 id: e53ee91e-e8cf-4dae-8eb4-8bf79dd4aed0
 source: moka
 url: https://app.mokahr.com/social-recruitment/step/94904/job/e53ee91e-e8cf-4dae-8eb4-8bf79dd4aed0
-lastmod: '2026-12-08T16:16:44'
+lastmod: '2026-12-14T15:44:41'
 date: '2026-05-12T16:22:04'
-location: 南山区
+location: 徐汇区, 南山区
 offices:
 - 南山区
+- 徐汇区
 ---
 
 负责内容：
