@@ -1,11 +1,11 @@
 ---
-title: Product Manager, Visuals
+title: Product Manager, Visuals / Video
 status: active
 id: 1735f9af-fbce-4f6c-9fbe-ac42eca09009
 source: ashby
 url: https://jobs.ashbyhq.com/suno/1735f9af-fbce-4f6c-9fbe-ac42eca09009
-lastmod: '2026-11-18T23:21:08.990+00:00'
-date: '2026-11-18T23:21:08.990+00:00'
+lastmod: '2026-12-16T19:21:11.324+00:00'
+date: '2026-12-16T19:21:11.324+00:00'
 location: NYC
 departments:
 - Product
@@ -20,7 +20,7 @@ Building the future of entertainment requires ambition. The pace is fast, the pr
 
 Suno is the fastest growing consumer entertainment company and the leader in AI music. We are backed by leading investors including Bond Capital, Menlo Ventures, Lightspeed Venture Partners, IVP, Forerunner, Union Square Ventures, Alkeon, Quiet, Matrix Partners, Schroders Capital and, NVentures (venture arm of NVIDIA).
 
-Founded in 2023 by Harvard alumni with a shared passion for music, Suno has quickly grown to **250 employees** while empowering more than 100 million people to create original songs. In 2026, we raised a **$400 million Series D** at a $5.4 billion valuation to continue building innovative products that amplify creativity and imagination.
+Founded in 2023 by Harvard alumni with a shared passion for music, Suno has quickly grown to **300 employees** while empowering more than 100 million people to create original songs. In 2026, we raised a **$400 million Series D** at a $5.4 billion valuation to continue building innovative products that amplify creativity and imagination.
 
 # **About the Role**
 
