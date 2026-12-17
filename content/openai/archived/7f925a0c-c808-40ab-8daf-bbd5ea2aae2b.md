@@ -1,6 +1,6 @@
 ---
 title: Product Manager, Healthcare
-status: active
+status: archived
 id: 7f925a0c-c808-40ab-8daf-bbd5ea2aae2b
 source: ashby
 url: https://jobs.ashbyhq.com/openai/7f925a0c-c808-40ab-8daf-bbd5ea2aae2b

@@ -1,6 +1,6 @@
 ---
 title: Deployment Lead (DL), FDE - Seoul
-status: active
+status: archived
 id: e47f0627-6aef-49b0-beea-f46cb6cc07ad
 source: ashby
 url: https://jobs.ashbyhq.com/openai/e47f0627-6aef-49b0-beea-f46cb6cc07ad
