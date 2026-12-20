@@ -13,17 +13,17 @@ departments:
 compensation: $200K – $250K • Offers Equity
 ---
 
-# About 1X
+## **About 1X**
 
 We’re building a general-purpose humanoid robot - one that does the work, handles the tasks, and gives people their time back. Simple, but it’s not.
 
-To do this right, we have to solve robotics, AI, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. If you’re inspired by this, you’ll thrive here. We’ve been at this since 2014 and we’re at the point where the hard problems are behind us and the hard work is in front of us.
+To do this right, we have to solve robotics, AI, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. If you’re inspired by this, you’ll thrive here. We’ve been at this since 2014 and we’re at the point where the hard problems are behind us and the *hard work* is in front of us.
 
 NEO is our flagship - a home robot designed to move, learn, and operate in the real world alongside real people. We’re not demoing it - we’re shipping it. We’re excited to meet you, if this excites you.
 
 If you’ve spent your career working on problems that matter and want to see them actually reach the world - this is that moment. We’re scaling, we’re hiring with intention, and we need people who want to build something that will genuinely change how humans spend their time - safely creating abundance for all.
 
-# About the Team
+## **About the Team**
 
 1X Labs exists to provide the science and technology that enables human-level, general-purpose humanoids.
 
@@ -31,7 +31,7 @@ We are rigorous about identifying the gap between current robotic performance an
 
 The Biomechanics function sits at the intersection of biology and engineering. We use biological systems not as templates to copy, but as reference systems that reveal what high-performance interaction, movement, sensing, and adaptation actually require.
 
-# Your Charter
+## **Your Charter**
 
 Define what human-level performance means in quantitative, engineering-relevant terms and translate those insights into specifications that guide the development of humanoid robots.
 
@@ -39,7 +39,7 @@ You will study biological systems to understand how they generate force, absorb 
 
 As a Biomechanics Researcher, your work will help ensure that engineering decisions remain grounded in the realities of biological performance rather than arbitrary technical metrics.
 
-# Key Outcomes
+## **Key Outcomes**
 
 * Develop quantitative performance models that define human-level capability across locomotion, manipulation, sensing, and physical interaction
 * Establish engineering specifications and benchmarks derived from biological systems that directly influence hardware and software development
@@ -47,7 +47,7 @@ As a Biomechanics Researcher, your work will help ensure that engineering decisi
 * Identify performance gaps between robotic systems and biological reference systems, providing actionable guidance for closing them
 * Enable cross-functional teams to make better design decisions by translating biological insights into practical engineering constraints and opportunities
 
-# Key Competencies
+## **Key Competencies**
 
 * Deep expertise in biomechanics and biological performance analysis
 * Ability to translate biological observations into engineering models, specifications, and design requirements
@@ -55,7 +55,7 @@ As a Biomechanics Researcher, your work will help ensure that engineering decisi
 * Ability to work effectively across multiple disciplines including robotics, controls, materials, sensing, and mechanical systems
 * Intellectual rigor combined with the ability to operate effectively in highly ambiguous research environments
 
-# Minimum Requirements
+## **Minimum Requirements**
 
 * PhD in Biomechanics, Biomedical Engineering, Mechanical Engineering, or a closely related field with 5+ years of experience.
 * Demonstrated expertise beyond descriptive biomechanics, with a focus on modeling, quantitative analysis, or engineering applications
@@ -63,7 +63,7 @@ As a Biomechanics Researcher, your work will help ensure that engineering decisi
 * Proven ability to translate biological insights into actionable engineering specifications or performance targets
 * Strong experimental experience, including test design, instrumentation, data collection, and analysis
 
-# Preferred Skills
+## **Preferred Skills**
 
 * Experience developing quantitative models of biological motion, force generation, sensing, or adaptation
 * Experience working with robotics, electromechanical systems, or advanced hardware platforms
@@ -72,13 +72,11 @@ As a Biomechanics Researcher, your work will help ensure that engineering decisi
 
 Experience studying biological materials, soft tissues, tactile systems, or locomotion dynamics
 
-# What does a successful 1X Team Member look like?
+## **What does a successful 1X Team Member look like**
 
 Team members at 1X who thrive here are builders. They move fast, own their work completely, and treat time like it’s the one thing you can’t get back - because it is. They say what they mean, finish what they start, and hold themselves to a standard before anyone has to ask. We push each other to be better, and we do it with honesty and respect.
 
-Within 1X Labs, successful researchers are deeply grounded in their domain while remaining capable of influencing adjacent fields. They use evidence to drive decisions, seek fundamental understanding rather than surface-level optimization, and care deeply about whether their insights survive contact with real systems, real products, and real-world constraints.
-
-# Benefits
+## **Benefits**
 
 * Comprehensive medical, dental, and vision coverage
 * Generous paid time off, company holidays, and parental leave
@@ -89,6 +87,6 @@ Within 1X Labs, successful researchers are deeply grounded in their domain while
 * Employee Assistance Program (EAP) for mental health, financial, and personal support
 * Onsite snacks and catered lunches
 
-# Equal Opportunity Employer
+## **Equal Opportunity Employer**
 
 1X is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, gender, gender identity or expression, sexual orientation, national origin, ancestry, citizenship, age, marital status, medical condition, genetic information, disability, military or veteran status, justice system impact, or any other characteristic protected under applicable federal, state, or local law.

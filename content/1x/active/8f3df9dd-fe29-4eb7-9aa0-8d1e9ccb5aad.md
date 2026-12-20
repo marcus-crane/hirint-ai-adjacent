@@ -12,23 +12,23 @@ departments:
 compensation: $175K – $215K • Offers Equity
 ---
 
-# **About 1X**
+## **About 1X**
 
 We’re building a general-purpose humanoid robot - one that does the work, handles the tasks, and gives people their time back. Simple, but it’s not.
 
-To do this right, we have to solve robotics, AI, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. If you’re inspired by this, you’ll thrive here. We’ve been at this since 2014 and we’re at the point where the hard problems are behind us and the hard work is in front of us.
+To do this right, we have to solve robotics, AI, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. If you’re inspired by this, you’ll thrive here. We’ve been at this since 2014 and we’re at the point where the hard problems are behind us and the *hard work* is in front of us.
 
 NEO is our flagship - a home robot designed to move, learn, and operate in the real world alongside real people. We’re not demoing it - we’re shipping it. We’re excited to meet you, if this excites you.
 
 If you’ve spent your career working on problems that matter and want to see them actually reach the world - this is that moment. We’re scaling, we’re hiring with intention, and we need people who want to build something that will genuinely change how humans spend their time - safely creating abundance for all.
 
-# **About the Team**
+## **About the Team**
 
 Our Hardware Engineering team is responsible for developing the mechanical systems that enable NEO to move safely, efficiently, and reliably in the real world. We work across mechanical design, structural mechanics, materials science, actuation, sensing, controls, manufacturing, and reliability to develop highly integrated robotic hardware.
 
 Tendon-driven systems are a critical part of how we transmit force and motion throughout NEO. We develop these systems from fundamental material characterization and early prototypes through validation and production-ready hardware, solving challenging problems in rope mechanics, routing, wear, fatigue, friction, packaging, and reliability.
 
-# **Your Charter**
+## **Your Charter**
 
 Build the tendon systems that make humanoid robots move.
 
@@ -38,7 +38,7 @@ This is a highly hands-on role. You will design in CAD, perform structural analy
 
 Your work will directly impact NEO’s strength, range of motion, efficiency, weight, reliability, lifetime, and overall physical performance.
 
-# **Key Outcomes**
+## **Key Outcomes**
 
 * Design and release robust tendon-driven transmission systems and routing architectures for NEO
 * Develop lightweight structural designs that meet demanding strength, stiffness, packaging, fatigue, and reliability requirements
@@ -51,7 +51,7 @@ Your work will directly impact NEO’s strength, range of motion, efficiency, we
 * Partner with controls, electrical, manufacturing, reliability, and materials teams to integrate tendon systems with actuators, sensors, and the broader robot architecture
 * Establish a rigorous experimental and technical knowledge base that accelerates future tendon-system development
 
-# **Key Competencies**
+## **Key Competencies**
 
 * Strong mechanical engineering fundamentals across structures, mechanisms, kinematics, stress analysis, materials, fatigue, friction, and machine design
 * Deep understanding of tendon-driven mechanisms, cable or rope routing, pulleys, capstans, terminations, and flexible transmission systems
@@ -62,7 +62,7 @@ Your work will directly impact NEO’s strength, range of motion, efficiency, we
 * Strong problem-solving ability in ambiguous environments where requirements and failure mechanisms may not initially be well understood
 * Strong collaboration and communication skills across mechanical, controls, electrical, materials, manufacturing, and reliability teams
 
-# **Minimum Requirements**
+## **Minimum Requirements**
 
 * Bachelor’s or Master’s degree in Mechanical Engineering, Aerospace Engineering, Robotics, or a closely related technical field
 * 3-6 years of professional mechanical engineering experience developing complex mechanical, robotic, electromechanical, or similar physical systems
@@ -77,7 +77,7 @@ Your work will directly impact NEO’s strength, range of motion, efficiency, we
 * Hands-on fabrication, assembly, testing, and debugging experience with physical hardware
 * Ability to operate effectively in a fast-paced, multidisciplinary hardware engineering environment
 
-# **Preferred Skills**
+## **Preferred Skills**
 
 * Direct experience designing tendon-driven robotic systems or other high-performance flexible transmission systems
 * Experience with high-performance synthetic fibers such as UHMWPE, aramid, LCP, or similar engineering fibers
@@ -91,17 +91,11 @@ Your work will directly impact NEO’s strength, range of motion, efficiency, we
 * Experience taking hardware from prototype through design validation, reliability testing, NPI, and production ramp
 * Experience in robotics, aerospace, medical devices, industrial automation, high-performance sporting goods, ropes/textiles, or other industries involving highly loaded flexible structures
 
-# **What does a successful 1X Team Member look like?**
+## **What does a successful 1X Team Member look like**
 
 Team members at 1X who thrive here are builders. They move fast, own their work completely, and treat time like it’s the one thing you can’t get back - because it is. They say what they mean, finish what they start, and hold themselves to a standard before anyone has to ask. We push each other to be better, and we do it with honesty and respect.
 
-Successful engineers at 1X are deeply connected to the hardware. They understand that great robots are built through thousands of thoughtful engineering decisions, fast iteration, rigorous testing, and an obsession with making the whole system better.
-
-For this role specifically, success means being comfortable with problems that do not have obvious answers. You might spend one day analyzing a tendon routing architecture in CAD, the next building a test rig, and the next cutting apart a failed rope assembly to understand exactly why it failed. You use first principles and data rather than assumptions, and you are equally comfortable designing sophisticated mechanical systems and getting your hands dirty building them.
-
-Most importantly, you take ownership of the system from fundamental material behavior through a tendon assembly operating reliably on a robot in the real world.
-
-# **Benefits**
+## **Benefits**
 
 * Comprehensive medical, dental, and vision coverage
 * Generous paid time off, company holidays, and parental leave
@@ -112,6 +106,6 @@ Most importantly, you take ownership of the system from fundamental material beh
 * Employee Assistance Program (EAP) for mental health, financial, and personal support
 * Onsite snacks and catered lunches
 
-# **Equal Opportunity Employer**
+## **Equal Opportunity Employer**
 
-1X is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, gender, gender identity or expression, sexual orientation, national origin, ancestry, citizenship, age, marital status, medical condition, genetic information, disability, military or veteran status, justice system impact, or any other characteristic protected under applicable federal, state, or local law
+1X is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, gender, gender identity or expression, sexual orientation, national origin, ancestry, citizenship, age, marital status, medical condition, genetic information, disability, military or veteran status, justice system impact, or any other characteristic protected under applicable federal, state, or local law.
