@@ -1,5 +1,5 @@
 ---
-title: Infrastructure Manager- Design & Construction
+title: Infrastructure Manager — Design & Construction
 status: active
 id: ca083dc6-e167-4fed-af2f-d68afd3b98d9
 source: ashby
@@ -22,7 +22,7 @@ compensation: $150K – $200K • Offers Equity
 
 # **About 1X**
 
-We're building humanoid robots that work in home - doing the chores, handling the tasks, and giving people their time back. Simple, but it's not.
+We’re building a general-purpose humanoid robot - one that does the work, handles the tasks, and gives people their time back. Simple, but it’s not.
 
 To do this right, we have to solve robotics, AI, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. If you're inspired by this, you'll thrive here. We've been at this since 2014 and we're at the point where the hard problems are behind us and the *hard work* is in front of us.
 
@@ -74,10 +74,6 @@ The mission of this role is to own the continuous stream of capital projects tha
 # **What does a successful 1X Team Member look like**
 
 Team members at 1X who thrive here are builders. They move fast, own their work completely, and treat time like it's the one thing you can't get back - because it is. They say what they mean, finish what they start, and hold themselves to a standard before anyone has to ask. We push each other to be better, and we do it with honesty and respect.
-
-# **Compensation Range**
-
-$150,000 - $200,000 + Equity
 
 # **Benefits**
 

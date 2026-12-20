@@ -1,5 +1,5 @@
 ---
-title: 'Senior Mechanical Engineer - Ropes '
+title: Senior Mechanical Engineer — Ropes
 status: active
 id: 8f3df9dd-fe29-4eb7-9aa0-8d1e9ccb5aad
 source: ashby
@@ -14,7 +14,7 @@ compensation: $175K – $215K • Offers Equity
 
 # **About 1X**
 
-We’re building humanoid robots that work in home - doing the chores, handling the tasks, and giving people their time back. Simple, but it’s not.
+We’re building a general-purpose humanoid robot - one that does the work, handles the tasks, and gives people their time back. Simple, but it’s not.
 
 To do this right, we have to solve robotics, AI, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. If you’re inspired by this, you’ll thrive here. We’ve been at this since 2014 and we’re at the point where the hard problems are behind us and the hard work is in front of us.
 
@@ -100,10 +100,6 @@ Successful engineers at 1X are deeply connected to the hardware. They understand
 For this role specifically, success means being comfortable with problems that do not have obvious answers. You might spend one day analyzing a tendon routing architecture in CAD, the next building a test rig, and the next cutting apart a failed rope assembly to understand exactly why it failed. You use first principles and data rather than assumptions, and you are equally comfortable designing sophisticated mechanical systems and getting your hands dirty building them.
 
 Most importantly, you take ownership of the system from fundamental material behavior through a tendon assembly operating reliably on a robot in the real world.
-
-# **Compensation Range**
-
-$175,000 - $215,000 + Equity
 
 # **Benefits**
 

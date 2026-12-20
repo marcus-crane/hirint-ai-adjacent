@@ -1,5 +1,5 @@
 ---
-title: Staff Engineer, Loads & Dynamics
+title: Staff Engineer — Loads & Dynamics
 status: active
 id: fb9e6beb-e4b8-4b1a-bc0a-beab5b9f86b8
 source: ashby
@@ -15,7 +15,7 @@ compensation: $207K – $253K • Offers Equity
 
 # About 1X
 
-We’re building humanoid robots that work in home - doing the chores, handling the tasks, and giving people their time back. Simple, but it’s not.
+We’re building a general-purpose humanoid robot - one that does the work, handles the tasks, and gives people their time back. Simple, but it’s not.
 
 To do this right, we have to solve robotics, AI, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. If you’re inspired by this, you’ll thrive here. We’ve been at this since 2014 and we’re at the point where the hard problems are behind us and the hard work is in front of us.
 
@@ -74,10 +74,6 @@ You will define the structural loading environment, develop simulation and exper
 Team members at 1X who thrive here are builders. They move fast, own their work completely, and treat time like it’s the one thing you can’t get back—because it is. They say what they mean, finish what they start, and hold themselves to a standard before anyone has to ask. We push each other to be better, and we do it with honesty and respect.
 
 Successful Structural Dynamics & Validation Engineers combine deep analytical expertise with a practical engineering mindset. They are equally comfortable building simulation models, instrumenting hardware, analyzing complex test data, and collaborating across disciplines to solve challenging system-level problems. They are driven by curiosity, rigor, and the pursuit of engineering excellence, ensuring every design performs reliably under real-world operating conditions.
-
-# Compensation Range
-
-$207,000 – $253,000 + Equity
 
 # Benefits
 
