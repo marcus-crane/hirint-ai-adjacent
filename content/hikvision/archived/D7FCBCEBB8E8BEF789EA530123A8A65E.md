@@ -1,6 +1,6 @@
 ---
 title: 战略与品牌-市场研究专员-杭州
-status: active
+status: archived
 id: D7FCBCEBB8E8BEF789EA530123A8A65E
 source: hikvision
 url: https://talent.hikvision.com/society/postDetail?postSecureId=D7FCBCEBB8E8BEF789EA530123A8A65E
