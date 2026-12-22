@@ -9,7 +9,7 @@ date: '2026-11-17T20:55:18.868+00:00'
 location: San Francisco
 departments:
 - Finance
-compensation: $185K – $260K • Offers Equity
+compensation: $234K – $260K • Offers Equity
 ---
 
 ## **About the Team**
