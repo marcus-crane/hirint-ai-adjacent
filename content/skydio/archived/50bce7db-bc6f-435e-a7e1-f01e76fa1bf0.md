@@ -1,6 +1,6 @@
 ---
 title: Program Manager, DFR - New Jersey
-status: active
+status: archived
 id: 50bce7db-bc6f-435e-a7e1-f01e76fa1bf0
 source: ashby
 url: https://jobs.ashbyhq.com/skydio/50bce7db-bc6f-435e-a7e1-f01e76fa1bf0

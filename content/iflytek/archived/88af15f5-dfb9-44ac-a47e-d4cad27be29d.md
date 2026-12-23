@@ -1,6 +1,6 @@
 ---
 title: 国家智能语音创新中心-机器人系统集成&车载落地工程师-合肥(J14402)
-status: active
+status: archived
 id: 88af15f5-dfb9-44ac-a47e-d4cad27be29d
 source: beisen
 url: https://iflytek.zhiye.com/jobs/88af15f5-dfb9-44ac-a47e-d4cad27be29d
