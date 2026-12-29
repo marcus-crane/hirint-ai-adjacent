@@ -9,7 +9,7 @@ date: '2026-07-07T16:40:15.496+00:00'
 location: San Carlos, CA
 departments:
 - Legal
-compensation: $270K – $330K
+compensation: $270K – $330K • Offers Equity
 ---
 
 ## **About 1X**
