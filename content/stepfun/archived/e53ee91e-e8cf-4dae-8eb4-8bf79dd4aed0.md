@@ -1,6 +1,6 @@
 ---
 title: NFC/UWB开发工程师
-status: active
+status: archived
 id: e53ee91e-e8cf-4dae-8eb4-8bf79dd4aed0
 source: moka
 url: https://app.mokahr.com/social-recruitment/step/94904/job/e53ee91e-e8cf-4dae-8eb4-8bf79dd4aed0

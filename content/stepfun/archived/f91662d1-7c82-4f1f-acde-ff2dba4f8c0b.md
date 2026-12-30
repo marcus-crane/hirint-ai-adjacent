@@ -1,6 +1,6 @@
 ---
 title: 语音标注交付专家
-status: active
+status: archived
 id: f91662d1-7c82-4f1f-acde-ff2dba4f8c0b
 source: moka
 url: https://app.mokahr.com/social-recruitment/step/94904/job/f91662d1-7c82-4f1f-acde-ff2dba4f8c0b
